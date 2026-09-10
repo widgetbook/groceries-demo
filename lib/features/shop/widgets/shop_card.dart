@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart' show Colors;
 import 'package:flutter/widgets.dart' hide Icon;
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
@@ -46,7 +47,9 @@ class ShopCard extends StatelessWidget {
                         ),
                         Text(
                           '\$${fruit.price.toStringAsFixed(2)}',
-                          style: AppTheme.of(context).typography.bodyMedium,
+                          style: AppTheme.of(context).typography.bodyMedium.copyWith(
+                            color: Colors.grey,
+                          ),
                         ),
                       ],
                     ),
@@ -70,7 +73,7 @@ class ShopCard extends StatelessWidget {
                 ),
               ),
               child: Icon(
-                FontAwesomeIcons.circlePlus,
+                FontAwesomeIcons.cartPlus,
                 onTap: onTap,
               ),
             ),
